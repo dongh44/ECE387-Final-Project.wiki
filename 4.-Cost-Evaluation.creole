@@ -7,4 +7,5 @@ Arduino Uno R3 Development Board, Kit Microcontroller Based on ATmega328 and ATM
 Led: depends on type, for experimental one it always comes with a pack. Assume $0.2 each.
 
 Total cost for Ultrasonic-Led one: $22.43
+
 Total cost for PIR-Led one: 29.96
